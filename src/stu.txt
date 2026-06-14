@@ -1,0 +1,6 @@
+Name                     Roll    Hindi  English    Maths Percentage Greads
+---------------------------------------------------------------------------------------
+rahul sharma               45       89       69       68      75.33     B
+lakshay prajapat           65       89       87       74      83.33     B
+kunal kamewal              12       87       47       78      70.67     C
+gaurav Prajapat            51       89       69       85      81.00     B
